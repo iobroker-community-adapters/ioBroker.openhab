@@ -86,7 +86,11 @@
       "type": "free"
     },
     "platform": "Javascript/Node.js",
-    "localLink": "%protocol%://%host%:%port%/",
+    "localLinks": {
+      "_default": {
+        "link": "%protocol%://%host%:%port%/"
+      }
+    },
     "mode": "daemon",
     "icon": "openhab.png",
     "enabled": false,
